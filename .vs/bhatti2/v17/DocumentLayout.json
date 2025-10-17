@@ -1,0 +1,732 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\controller2\\registerowner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\controller2\\registerowner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\controller2\\loginowner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\controller2\\loginowner.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\controller2\\ownerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\controller2\\ownerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\controller2\\showcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\controller2\\showcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\controllers\\controller2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\controllers\\controller2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\controller2\\showthokla.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\controller2\\showthokla.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\controller2\\showbread.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\controller2\\showbread.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\showbreadorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\showbreadorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\AppData\\Local\\Temp\\gebm42u0..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\bread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\bread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\bread.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\bread.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Owners.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\20251015090623_addowner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\20251015090623_addowner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\customercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\customercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\thokla.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\thokla.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\order.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\order.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\home\\breadorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\home\\breadorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\thokla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\thokla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\customercontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\customercontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\20251014085527_makecidnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\20251014085527_makecidnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Thoklas.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Breads.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\20251014084604_addcustomerrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\20251014084604_addcustomerrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery5.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery5.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\20251014062331_breads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\20251014062331_breads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\20251014055812_removeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\20251014055812_removeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery2.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\AppData\\Local\\Temp\\0k3uec33..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Customers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\AppData\\Local\\Temp\\nbagngqe..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\AppData\\Local\\Temp\\fh5fbonh..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|c:\\users\\gaurav\\source\\repos\\bhatti2\\bhatti2\\migrations\\20251014083107_thoklas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A15632A-2CBF-4BFB-880D-EC5DB0CED343}|bhatti2\\bhatti2.csproj|solutionrelative:bhatti2\\migrations\\20251014083107_thoklas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\AppData\\Local\\Temp\\gebm42u0..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GAURAV\\AppData\\Local\\Temp\\gebm42u0..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 205,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "bhatti2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwH4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T09:36:23.147Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAIsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T09:29:06.415Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Controller2.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Controllers\\Controller2.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Controllers\\Controller2.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Controllers\\Controller2.cs",
+              "RelativeToolTip": "bhatti2\\Controllers\\Controller2.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAIwFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T07:17:52.779Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Owner.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\Owner.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Owner.cs",
+              "RelativeToolTip": "bhatti2\\Models\\Owner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:46:01.732Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OwnerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\OwnerDashboard.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Controller2\\OwnerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\OwnerDashboard.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Controller2\\OwnerDashboard.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAF0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T09:24:38.426Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShowCustomer.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\ShowCustomer.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Controller2\\ShowCustomer.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\ShowCustomer.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Controller2\\ShowCustomer.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAHQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T13:09:47.252Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShowThokla.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\ShowThokla.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Controller2\\ShowThokla.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\ShowThokla.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Controller2\\ShowThokla.cshtml",
+              "ViewState": "AgIAAIMAAAAAAAAAAADwv4cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T12:25:59.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\gebm42u0..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\gebm42u0..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-15T12:08:29.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShowBread.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\ShowBread.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Controller2\\ShowBread.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\ShowBread.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Controller2\\ShowBread.cshtml",
+              "ViewState": "AgIAAIMAAAAAAAAAAADwv5YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T11:49:36.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShowBreadOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\ShowBreadOrder.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\ShowBreadOrder.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\ShowBreadOrder.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\ShowBreadOrder.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T11:46:41.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Bread.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Bread.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\Bread.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Bread.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\Bread.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T07:54:45.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterOwner.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\RegisterOwner.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Controller2\\RegisterOwner.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\RegisterOwner.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Controller2\\RegisterOwner.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:30:15.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "dbo.Owners.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Owners.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Owners.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-15T09:14:20.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251015090623_addowner.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251015090623_addowner.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\20251015090623_addowner.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251015090623_addowner.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\20251015090623_addowner.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:06:27.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Order.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Order.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\Order.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Order.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\Order.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T14:21:31.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BreadOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\BreadOrder.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\BreadOrder.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\BreadOrder.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\BreadOrder.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T10:26:36.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Program.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Program.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Program.cs",
+              "RelativeToolTip": "bhatti2\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T10:00:21.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginOwner.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\LoginOwner.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Controller2\\LoginOwner.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Controller2\\LoginOwner.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Controller2\\LoginOwner.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T09:17:12.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CustomerContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\CustomerContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\CustomerContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\CustomerContextModelSnapshot.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\CustomerContextModelSnapshot.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAswKkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T09:28:27.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "dbo.Breads [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Breads.sql",
+              "ToolTip": "dbo.Breads [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T09:10:39.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SQLQuery5.sql",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery5.sql",
+              "RelativeDocumentMoniker": "SQLQuery5.sql",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery5.sql",
+              "RelativeToolTip": "SQLQuery5.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T09:05:09.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SQLQuery3.sql ",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery3.sql",
+              "RelativeDocumentMoniker": "SQLQuery3.sql",
+              "ToolTip": "SQLQuery3.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T09:02:37.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Thokla.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Thokla.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\Thokla.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Thokla.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\Thokla.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T08:06:34.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251014085527_MakeCidNullable.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014085527_MakeCidNullable.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\20251014085527_MakeCidNullable.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014085527_MakeCidNullable.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\20251014085527_MakeCidNullable.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:55:28.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SQLQuery2.sql",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery2.sql",
+              "RelativeDocumentMoniker": "SQLQuery2.sql",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\SQLQuery2.sql",
+              "RelativeToolTip": "SQLQuery2.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T08:52:12.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251014084604_AddCustomerRelations.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014084604_AddCustomerRelations.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\20251014084604_AddCustomerRelations.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014084604_AddCustomerRelations.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\20251014084604_AddCustomerRelations.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwCQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:46:05.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "dbo.Thoklas.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Thoklas.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Thoklas.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T08:38:32.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20251014083107_Thoklas.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014083107_Thoklas.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\20251014083107_Thoklas.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014083107_Thoklas.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\20251014083107_Thoklas.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:31:07.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Thokla.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Thokla.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\Thokla.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Thokla.cs",
+              "RelativeToolTip": "bhatti2\\Models\\Thokla.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T08:23:18.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20251014062331_Breads.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014062331_Breads.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\20251014062331_Breads.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014062331_Breads.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\20251014062331_Breads.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:23:31.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Bread.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Bread.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\Bread.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Bread.cs",
+              "RelativeToolTip": "bhatti2\\Models\\Bread.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:21:27.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "0k3uec33..sql",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\0k3uec33..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\0k3uec33..sql",
+              "ToolTip": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\0k3uec33..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\0k3uec33..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T06:19:46.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dbo.Orders.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Orders.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-14T06:05:05.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Order.cs",
+              "RelativeToolTip": "bhatti2\\Models\\Order.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA+wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:59:43.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20251014055812_removeorder.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014055812_removeorder.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Migrations\\20251014055812_removeorder.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Migrations\\20251014055812_removeorder.cs",
+              "RelativeToolTip": "bhatti2\\Migrations\\20251014055812_removeorder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:58:13.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "bhatti2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T05:49:06.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\Customer.cs",
+              "RelativeToolTip": "bhatti2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T13:46:24.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomerContext.cs",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\CustomerContext.cs",
+              "RelativeDocumentMoniker": "bhatti2\\Models\\CustomerContext.cs",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Models\\CustomerContext.cs",
+              "RelativeToolTip": "bhatti2\\Models\\CustomerContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T14:06:11.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "fh5fbonh..sql",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\fh5fbonh..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\fh5fbonh..sql",
+              "ToolTip": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\fh5fbonh..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\fh5fbonh..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-13T14:18:37.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T09:38:04.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T15:37:26.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "nbagngqe..sql",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\nbagngqe..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\nbagngqe..sql",
+              "ToolTip": "C:\\Users\\GAURAV\\AppData\\Local\\Temp\\nbagngqe..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\nbagngqe..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-12T19:40:45.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "dbo.Customers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Customers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_410SNMFV_SQLEXPRESS/bhatti2/True/SqlTable/dbo.Customers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-12T15:25:51.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "bhatti2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\GAURAV\\source\\repos\\bhatti2\\bhatti2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "bhatti2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T09:32:35.901Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

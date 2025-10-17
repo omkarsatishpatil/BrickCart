@@ -1,0 +1,93 @@
+﻿@model bhatti2.Models.Thokla
+
+<style>
+    .Main {
+        width: 1500px;
+        height: 720px;
+        /* border-style: groove; */
+        
+    }
+
+    .header {
+        width: 1500px;
+        height: 140px;
+        /* border-style: groove; */
+        display: flex;
+    }
+
+    .header1 {
+        width: 500px;
+        height: 140px;
+        /* border-style: groove; */
+    }
+
+    .header2 {
+        width: 1000px;
+        height: 140px;
+        /* border-style: groove; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: dodgerblue;
+        background-color: antiquewhite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 700;
+        font-size: 250%;
+    }
+
+    .mid p {
+        font-size: 200%;
+    }
+
+    .mid label {
+        font-size: 200%;
+    }
+
+    .mid input {
+        font-size: 200%;
+    }
+
+    .mid button {
+        font-size: 150%;
+    }
+
+    .mid {
+        width: 1500px;
+        height: 580px;
+        /* border-style: groove; */
+        padding-top: 50px;
+    }
+
+</style>
+
+
+    <form action="/Home/Thokla" method="post">
+        <div class="Main">
+            <div class="header">
+                <div class="header1">
+                    <img src="~/images/Bricks.jpg" width="490px" height="135px" />
+                </div>
+                <div class="header2">
+                    <p>Patil's Vitbhatti</p>
+                </div>
+
+            </div>
+
+            <div class="mid">
+                <center>
+                <p>Order Thokla</p> <br /><br />
+            <label>Thokla(6*4*9): </label>
+                <input type="number" asp-for="Thoklaquantity" placeholder="Enter quantity" />&nbsp;&nbsp; *&nbsp;&nbsp;
+                <input type="number" asp-for="Thoklarate" placeholder="Enter rate" /><br /> <br />
+                <button type="submit">Total Amount</button>&nbsp; &nbsp;&nbsp
+                <h3>@ViewData["b"]</h3>
+
+                <h3>@ViewData["success"]</h3><br /><br /><br />
+                <a href="/Home/Order"> <img src="~/images/box-arrow-left.svg" height="30px" width="30px" /></a>
+            </center>
+            </div>
+
+        </div>
+    </form>

@@ -1,0 +1,250 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - bhatti1</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/bhatti1.styles.css" asp-append-version="true" />
+    <style>
+        .whole{
+            width:1500px;
+            height:720px;
+            /* border-style:groove; */
+        }
+
+        .header {
+            width: 1500px;
+            height: 120px;
+            /* border-style: groove; */
+            color: white;
+            display:flex;
+            /* font-weight:800;
+            font-size:250%;
+            display:flex;
+            justify-content:center;
+            align-items:center; */
+            background-color: antiquewhite;
+        }
+        .p1{
+            width: 500px;
+            height: 120px;
+
+        }
+        .p2{
+            width: 500px;
+            height: 120px;
+            /* border-style: groove; */
+            /* border-color:white; */
+            color:dodgerblue;
+            background-color: antiquewhite;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-weight:700;
+            font-size:250%;
+        }
+
+        .p3 {
+            width: 500px;
+            height: 120px;
+            /* border-style: groove; */
+            display:flex;
+            align-items:center;
+            justify-content:end;
+            color:black;
+            padding:10px;
+            background-color: antiquewhite;
+
+        }
+        .p3 a{
+            color:black;
+            padding:20px;
+            background-color:antiquewhite;
+        }
+        .links{
+            width: 1500px;
+            height: 60px;
+            /* border-style:groove; */
+            background-color: antiquewhite;
+            /* align-items:center; */
+            /* justify-content:end; */
+
+        }
+        .link1{
+            width: 400px;
+            height: 60px;
+            /* border-style: groove; */
+            align-items: center;
+            justify-content:center;
+        }
+        .links a{
+            padding-right:50px;
+
+
+        }
+        .main{
+            width: 1500px;
+            height: 500px;
+            /* border-style: groove; */
+            display:flex;
+            /* border-style: groove; */
+        }
+        .m1{
+            width: 450px;
+            height: 500px;
+            /* border-style: groove; */
+            padding-left:20px;
+            padding-top:20px;
+            font-size:180%;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            /* background-color: #BF092F; */
+            background-color: antiquewhite;
+            color:dodgerblue;
+
+            /* animation setup */
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 5.5s ease-out forwards;
+        }
+        @@keyframes fadeUp {
+            0%
+
+        {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        }
+
+        .m2 {
+            width: 1050px;
+            height: 500px;
+            /* border-style: groove; */
+        }
+
+        .footer {
+            width: 1500px;
+            height: 40px;
+            /* border-style: groove; */
+        }
+        /* ✅ SIDEBAR STYLE */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            right: -300px; /* hidden initially */
+            width: 300px;
+            height: 100%;
+            background-color: #f8f9fa;
+            box-shadow: -2px 0 8px rgba(0, 0, 0, 0.3);
+            transition: right 0.4s ease;
+            padding: 20px;
+            z-index: 1000;
+        }
+
+            .sidebar.active {
+                right: 0; /* slides in */
+            }
+
+        .close-btn {
+            display: block;
+            text-align: right;
+            font-size: 22px;
+            cursor: pointer;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="whole">
+        <div class="header">
+            <div class="p1">
+                <img src="~/images/1645433585-red-bricks-comaron.jpg" width="500px" height="80px" />
+            </div>
+            <div class="p2">
+                <p>Patil's Vitbhatti</p>
+            </div>
+            <div class="p3">
+                <a href="/Home/Aboutus">About Us</a>
+                <a href="">Contact Us</a>
+                <a href="#" id="sidebarBtn"><img src="~/images/list.svg" width="25px" height="25px" /></a>
+
+            </div>
+
+
+        </div>
+        <div class="links">
+            <center>
+
+                <a href="/Home/Register">CustomerRegister</a>
+                <a href="/Home/Login">CustomerLogin</a>
+               
+            </center>
+
+        </div>
+        <div class="main">
+            <div class="m1">
+                <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+                <p>Build</p><br />
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbspYour</p><br />
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbspDream</p><br />
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbspHouse</p><br />
+
+            </div>
+            <div class="m2">
+
+                <img src="~/images/vecteezy_beautiful-modern-house-exterior-with-carport-modern_26585325.jpg" width="1050px" height="500px" />
+            </div>
+
+        </div>
+        @* @RenderBody() *@
+        <div class="footer"></div>
+
+    </div>
+    <div class="sidebar" id="sidebar">
+        <span class="close-btn" id="closeSidebar">&times;</span>
+        <h3>Menu</h3><br />
+        <a href="/Controller2/RegisterOwner">Register</a><br><br />
+        <a href="/Controller2/LoginOwner">Login</a><br><br />
+        <a href="">About Us</a><br><br />
+        <a href="">Contact</a><br />
+    </div>
+
+    <!-- ✅ JAVASCRIPT -->
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const sidebarBtn = document.getElementById('sidebarBtn');
+        const closeSidebar = document.getElementById('closeSidebar');
+
+        sidebarBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            sidebar.classList.add('active');
+        });
+
+        closeSidebar.addEventListener('click', function () {
+            sidebar.classList.remove('active');
+        });
+
+        // Optional: close sidebar when clicking outside
+        window.addEventListener('click', function (e) {
+            if (!sidebar.contains(e.target) && !sidebarBtn.contains(e.target)) {
+                sidebar.classList.remove('active');
+            }
+        });
+        
+    </script>
+
+
+</body>
+</html>

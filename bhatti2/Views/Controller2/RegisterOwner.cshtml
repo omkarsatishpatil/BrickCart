@@ -1,0 +1,59 @@
+﻿@model bhatti2.Models.Owner
+@{
+    ViewData["Title"] = "RegisterOwner";
+}
+
+<style>
+    .Main {
+        margin-top: 60px;
+        width: 500px;
+        height: 500px;
+        /* border-style:groove; */
+        /* margin:10px; */
+        padding: 25px;
+        background-color: beige;
+        border-radius: 20px;
+    }
+
+        .Main p {
+            margin: 10px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: dodgerblue;
+            font-size: x-large;
+        }
+
+        .Main label {
+            font-size: large;
+        }
+
+        .Main button {
+            width: 100px;
+            height: 40px;
+            background-color: blue;
+            color: white;
+        }
+</style>
+
+
+
+
+<center>
+    <form action="RegisterOwner" method="post">
+        <div class="Main">
+            <p>Register Form</p><br />
+            <label>Name: </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="" name="oname" placeholder="Enter Name" /><br /><br />
+            <label>Email: </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="" name="oemail" placeholder="Enter Email" /><br /><br />
+            <label>Password: </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="" name="opass" placeholder="Enter Password" /><br /><br />
+            <label>Mobile No: </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="" name="omob" placeholder="Enter Mobile No" /><br /><br />
+            <label>Address: </label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="" name="oaddress" placeholder="Enter Address" /><br /><br /><br /><br />
+            <button type="submit">Submit</button><br /><br />
+            <h4>@ViewData["x"]</h4>
+
+        </div>
+    </form>
+</center>

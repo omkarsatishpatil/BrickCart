@@ -1,0 +1,130 @@
+﻿
+<style>
+    .Main {
+        width: 1500px;
+        height: 720px;
+        /* border-style:groove; */
+    }
+
+    .header {
+        width: 1500px;
+        height: 140px;
+        /* border-style: groove; */
+        display: flex;
+    }
+
+    .header1 {
+        width: 500px;
+        height: 140px;
+        /* border-style: groove; */
+    }
+
+    .header2 {
+        width: 1000px;
+        height: 140px;
+        /* border-style: groove; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: dodgerblue;
+        background-color: antiquewhite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 700;
+        font-size: 250%;
+    }
+
+    .middle{
+        width: 1500px;
+        height: 50px;
+        /* border-style: groove; */
+    }
+    .mid{
+        width: 1500px;
+        height: 530px;
+        /* border-style:groove; */
+        display:flex;
+    }
+    .mid1{
+        width: 750px;
+        height: 530px;
+        /* border-style: groove; */
+    }
+
+    .mid2 {
+        width: 750px;
+        height: 530px;
+        /* border-style: groove; */
+    }
+    .box{
+        padding-top:15px;
+        margin-left:150px;
+        margin-top:50px;
+        width: 450px;
+        height: 430px;
+        /* border-style: groove; */
+    }
+    .box1{
+        width: 250px;
+        height: 130px;
+        /* border-style: groove; */
+        margin-left: 150px;
+        padding-top: 60px;
+        padding-left: 65px;
+        background-color:lemonchiffon;
+        margin-bottom:20px;
+    }
+
+    .box2{
+        width: 250px;
+        height: 130px;
+        /* border-style: groove; */
+        margin-left: 150px;
+        padding-top: 60px;
+        padding-left: 65px;
+        background-color: lemonchiffon;
+        margin-bottom: 20px;
+        
+    }
+
+    .box3{
+        width: 250px;
+        height: 130px;
+        /* border-style: groove; */
+        margin-left: 150px;
+        padding-top:60px;
+        padding-left: 65px;
+        background-color: lemonchiffon;
+        margin-bottom: 20px;
+    }
+    </style>
+
+<div class="Main">
+    <div class="header">
+        <div class="header1">
+            <img src="~/images/Bricks.jpg" width="490px" height="135px" />
+        </div>
+        <div class="header2">
+            <p>Patil's Vitbhatti</p>
+        </div>
+
+    </div>
+    <div class="middle"></div>
+
+    <div class="mid">
+        <div class="mid1">
+            <img src="~/images/bhatti.jpg" width="750px" height="530px"/>
+        </div>
+        <div class="mid2">
+            <div class="box">
+                <div class="box1"><a href="/Controller2/ShowBread">Show Bread Orders</a></div>
+                <div class="box2"><a href="/Controller2/ShowThokla">Show Thokla Orders</a></div>
+                <div class="box2"><a href="/Controller2/ShowCustomer">Show Customers</a></div>
+            </div>
+        </div>
+           
+            @* <a href="/Home/Order"> <img src="~/images/box-arrow-left.svg" height="30px" width="30px" /></a> *@
+       
+    </div>
+</div>
